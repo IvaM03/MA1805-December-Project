@@ -68,6 +68,7 @@ text("Try and click as many Mice \nas you can before the time runs out!", 20, 40
     }
     image(img, mouseX, mouseY, 64, 64);
 
+    //displays game over text and final score when timer reaches 0
     if (timer == 0) {
       textSize(100);
       fill(103,82,67);
